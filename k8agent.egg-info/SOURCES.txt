@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+k8agent/__init__.py
+k8agent/agent.py
+k8agent/cli.py
+k8agent/config.py
+k8agent/k8s_client.py
+k8agent/repl.py
+k8agent/tools.py
+k8agent.egg-info/PKG-INFO
+k8agent.egg-info/SOURCES.txt
+k8agent.egg-info/dependency_links.txt
+k8agent.egg-info/entry_points.txt
+k8agent.egg-info/requires.txt
+k8agent.egg-info/top_level.txt
+tests/test_tools.py
