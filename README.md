@@ -84,23 +84,3 @@ pytest tests/
 
 ---
 
-## 5. Publishing to PyPI
-
-To build and upload the package to PyPI so it can be installed globally via `pip`:
-
-1. **Install build tools:**
-   ```bash
-   pip install build twine
-   ```
-
-2. **Build the source and binary wheels:**
-   ```bash
-   python -m build
-   ```
-   *This generates `.tar.gz` and `.whl` files in the `dist/` directory.*
-
-3. **Upload to PyPI:**
-   ```bash
-   python -m twine upload dist/*
-   ```
-
